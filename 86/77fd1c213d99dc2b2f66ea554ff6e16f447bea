@@ -1,0 +1,91 @@
+local/qwen3-tts/speak.ps1
+  551bca709d578fc4 1-42
+local/qwen3-tts/test_tts.py
+  551bca709d578fc4 1-85
+.gitignore
+  551bca709d578fc4 4-9
+.cursor/skills/format-java-comments/SKILL.md
+  551bca709d578fc4 1-142
+local/wan21-video/demo_default.sh
+  551bca709d578fc4 1-5
+local/qwen3-tts/start_tts_server.sh
+  551bca709d578fc4 1-21
+local/wan21-video/demo_custom.sh
+  551bca709d578fc4 1-14
+local/qwen3-tts/README.md
+  551bca709d578fc4 1-148
+docker/docker/docker-compose-2c2g/docker-compose.yml
+  551bca709d578fc4 24,45
+local/qwen3-tts/demo_default.ps1
+  551bca709d578fc4 1-5
+local/wan21-video/demo_custom.ps1
+  551bca709d578fc4 1-14
+local/diffusers-image/download_model.ps1
+  551bca709d578fc4 1-11
+local/diffusers-image/demo_custom.ps1
+  551bca709d578fc4 1-13
+local/README.md
+  551bca709d578fc4 1-32
+windows/cursor/skills.md
+  551bca709d578fc4 1-354
+local/diffusers-image/generate_image.py
+  551bca709d578fc4 1-144
+local/diffusers-image/USAGE.md
+  h_d9aa333b75b3c1 2,4,6-90,92-99,101,103-110,112,114,116-120
+  551bca709d578fc4 1,3,5,91,100,102,111,113,115,121
+local/wan21-video/USAGE.md
+  551bca709d578fc4 1-124
+windows/docker/install-docker.md
+  551bca709d578fc4 1,3-5,124
+windows/README.md
+  551bca709d578fc4 1-8
+local/diffusers-image/demo_custom.sh
+  551bca709d578fc4 1-13
+local/wan21-video/README.md
+  551bca709d578fc4 1-219
+local/diffusers-image/demo_default.ps1
+  551bca709d578fc4 1-5
+local/qwen3-tts/start_tts_server.ps1
+  551bca709d578fc4 1-40
+local/wan21-video/generate_video.py
+  551bca709d578fc4 1-157
+local/diffusers-image/README.md
+  551bca709d578fc4 1-113
+local/diffusers-image/demo_default.sh
+  551bca709d578fc4 1-5
+local/comfyui-image/README.md
+  551bca709d578fc4 1-161
+.cursor/skills/no-restful-path-params/SKILL.md
+  551bca709d578fc4 1-128
+local/wan21-video/demo_default.ps1
+  551bca709d578fc4 1-5
+sql/scripts/oss_sts_platform/schema.sql
+  551bca709d578fc4 1-78
+local/qwen3-tts/demo_custom.ps1
+  551bca709d578fc4 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "8677fd1c213d99dc2b2f66ea554ff6e16f447bea",
+  "prompts": {
+    "551bca709d578fc4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cursor-bridge-synthetic",
+        "model": "unknown"
+      },
+      "human_author": "huang.huang1 <huang.huang1@jtexpress.com>",
+      "messages": [],
+      "total_additions": 3049,
+      "total_deletions": 709,
+      "accepted_lines": 2676,
+      "overriden_lines": 39
+    }
+  },
+  "humans": {
+    "h_d9aa333b75b3c1": {
+      "author": "huang.huang1"
+    }
+  }
+}
