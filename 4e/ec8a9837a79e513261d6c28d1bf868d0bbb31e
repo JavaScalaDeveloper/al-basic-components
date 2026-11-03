@@ -1,0 +1,70 @@
+local/freedictionary-api/lookup.ps1
+  551bca709d578fc4 1-11
+local/bilibili-translate/translate.ps1
+  551bca709d578fc4 1-16
+local/bilibili-translate/translate.py
+  551bca709d578fc4 1-125
+local/edge-tts/speak.ps1
+  551bca709d578fc4 1-19
+local/freedictionary-api/demo_default.ps1
+  551bca709d578fc4 1-3
+local/qwen3-tts/demo_custom.ps1
+  551bca709d578fc4 1,4
+centos/nginx配置与端口转发.sh
+  551bca709d578fc4 4,6,8-10,17,21-25,27-35,37-40
+local/qwen3-tts/speak.ps1
+  551bca709d578fc4 5,7,20,27,33-35,42
+local/bilibili-translate/README.md
+  551bca709d578fc4 1-138
+local/qwen3-tts/start_tts_server.ps1
+  551bca709d578fc4 1,3-7
+local/edge-tts/demo_default.ps1
+  551bca709d578fc4 1-3
+local/freedictionary-api/README.md
+  551bca709d578fc4 1-97
+local/qwen3-tts/demo_default.ps1
+  551bca709d578fc4 3
+local/qwen3-tts/start_tts_server.sh
+  551bca709d578fc4 3-5
+local/qwen3-tts/test_tts.py
+  551bca709d578fc4 52
+local/edge-tts/README.md
+  551bca709d578fc4 1-94
+local/edge-tts/speak.py
+  551bca709d578fc4 1-116
+local/qwen3-tts/README.md
+  551bca709d578fc4 1,3-5,7,10-11,14,16-17,21,23,25,28-29,32,34,36-42
+local/edge-tts/demo_custom.ps1
+  551bca709d578fc4 1-4
+local/README.md
+  551bca709d578fc4 9-12,30-32
+local/bilibili-translate/demo_default.ps1
+  551bca709d578fc4 1-8
+local/freedictionary-api/lookup.py
+  551bca709d578fc4 1-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "4eec8a9837a79e513261d6c28d1bf868d0bbb31e",
+  "prompts": {
+    "551bca709d578fc4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cursor-bridge-synthetic",
+        "model": "unknown"
+      },
+      "human_author": "JavaScalaDeveloper <50655096+JavaScalaDeveloper@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 1218,
+      "total_deletions": 583,
+      "accepted_lines": 881,
+      "overriden_lines": 15
+    }
+  },
+  "humans": {
+    "h_d9aa333b75b3c1": {
+      "author": "huang.huang1"
+    }
+  }
+}
