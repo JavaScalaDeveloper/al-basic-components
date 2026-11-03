@@ -49,7 +49,7 @@ def parse_args() -> argparse.Namespace:
         help="TTS 服务 OpenAI 兼容地址",
     )
     p.add_argument("--model", default="qwen3-tts", help="模型名")
-    p.add_argument("--voice", default="alloy", help="音色")
+    p.add_argument("--voice", default="Serena", help="音色")
     p.add_argument(
         "--response-format",
         default="mp3",

@@ -1,5 +1,4 @@
-# Demo：自定义文本 → outputs/hello.mp3
+param([string]$Text = "你好，这是本地 Qwen3 TTS。")
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
-python test_tts.py -t "你好，这是本地语音合成。" -o hello.mp3
-Write-Host "打开: $(Join-Path $PSScriptRoot 'outputs\hello.mp3')"
+.\speak.ps1 -Text $Text -Out "outputs\custom.mp3" -Voice Serena -Format mp3 -Speed 1.5
